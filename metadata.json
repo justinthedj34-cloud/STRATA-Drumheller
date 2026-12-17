@@ -1,0 +1,6 @@
+{
+  "name": "STRATA: Drumheller",
+  "description": "Explore the badlands of Drumheller across deep geological time strata. Discover, scan, and study 48+ prehistoric species with procedural Blockbench PBR rigs, streaming terrain chunks, and field research tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
